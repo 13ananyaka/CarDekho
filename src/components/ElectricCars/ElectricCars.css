@@ -1,0 +1,350 @@
+.electric-cars-section {
+  padding: 32px 28px 36px;
+  margin: 32px auto;
+  max-width: 1240px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.electric-cars-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 26px;
+}
+
+.electric-cars-section h2 {
+  font-size: clamp(2rem, 2.5vw, 2.4rem);
+  margin: 0;
+}
+
+.electric-cars-section p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.electric-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.electric-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.electric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.electric-card-image-wrap {
+  position: relative;
+  background: #f2f3f5;
+}
+
+.electric-card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  display: block;
+}
+
+.electric-card-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.electric-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px;
+}
+
+.electric-card-info {
+  display: grid;
+  gap: 8px;
+}
+
+.electric-card-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.electric-card-info p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.electric-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.electric-price {
+  font-weight: 800;
+  color: var(--orange);
+  font-size: 1rem;
+}
+
+.electric-card-button {
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.electric-card-button:hover {
+  background: var(--orange);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+  .electric-cards {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .electric-cars-section {
+    padding: 24px 20px 28px;
+    margin: 24px auto;
+  }
+
+  .electric-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .electric-card {
+    width: 100%;
+  }
+
+  .electric-card-body {
+    min-height: auto;
+  }
+}
+
+.upcoming-cars-section {
+  padding: 32px 28px 36px;
+  margin: 32px auto;
+  max-width: 1240px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.upcoming-cars-section .section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 26px;
+}
+
+.upcoming-cars-section h2 {
+  font-size: clamp(2rem, 2.5vw, 2.4rem);
+  margin: 0;
+}
+
+.upcoming-cars-section p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin: 0;
+}
+
+.upcoming-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.upcoming-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.upcoming-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+.upcoming-card-image-wrap {
+  position: relative;
+  background: #f2f3f5;
+}
+
+.upcoming-card-image {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  display: block;
+}
+
+.upcoming-card-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.upcoming-card-pill {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.upcoming-card-pill.pill-facelift {
+  background: #fff7f0;
+  color: var(--orange);
+}
+
+.upcoming-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+}
+
+.upcoming-card-info {
+  display: grid;
+  gap: 8px;
+}
+
+.upcoming-card-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.upcoming-card-info p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.upcoming-card-footer {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.upcoming-price {
+  font-weight: 800;
+  color: var(--text-primary);
+  font-size: 1rem;
+}
+
+.upcoming-estimated {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.upcoming-card-button {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.upcoming-card-button:hover {
+  background: var(--orange);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 22px;
+  color: var(--orange);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.view-all-link span {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 1024px) {
+  .upcoming-cards {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .upcoming-cars-section {
+    padding: 24px 20px 28px;
+    margin: 24px auto;
+  }
+
+  .upcoming-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .upcoming-card {
+    width: 100%;
+  }
+
+  .upcoming-card-body {
+    min-height: auto;
+  }
+}

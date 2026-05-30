@@ -1,0 +1,29 @@
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: var(--navbar-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--bg-white);
+  z-index: 998;
+  padding: 16px 20px;
+  overflow-y: auto;
+}
+
+.mobile-menu.open { display: block; }
+
+.mobile-menu ul li a {
+  display: block;
+  padding: 14px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.mobile-menu ul li.divider {
+  height: 1px;
+  background: var(--border-color);
+  margin: 8px 0;
+}
